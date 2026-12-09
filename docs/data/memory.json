@@ -1,8 +1,8 @@
 {
-  "lastScan": "2026-12-08T15:04:18.118058Z",
+  "lastScan": "2026-12-09T01:33:29.415572Z",
   "stats": {
     "events": 100,
-    "alerts": 3,
+    "alerts": 2,
     "orgs": 40,
     "newsArticles": 20
   },
@@ -11,7 +11,7 @@
     {
       "factor": "News Coverage",
       "score": 80,
-      "detail": "11 high-relevance articles"
+      "detail": "8 high-relevance articles"
     },
     {
       "factor": "Organization Risk",
@@ -25,6 +25,10 @@
     }
   ],
   "agentNotes": [
+    {
+      "summary": "Monitoring 15 news, 14 orgs, 49 jobs. 2 alerts.",
+      "timestamp": "2026-12-09T01:33:29.414948Z"
+    },
     {
       "summary": "Monitoring 15 news, 14 orgs, 45 jobs. 3 alerts.",
       "timestamp": "2026-12-08T15:04:18.117285Z"
@@ -60,10 +64,6 @@
     {
       "summary": "Monitoring 7 news, 14 orgs, 47 jobs. 3 alerts.",
       "timestamp": "2026-12-05T17:38:52.376857Z"
-    },
-    {
-      "summary": "Monitoring 7 news, 14 orgs, 47 jobs. 3 alerts.",
-      "timestamp": "2026-12-05T08:40:22.220016Z"
     }
   ],
   "connections": [
@@ -88,21 +88,39 @@
     },
     {
       "type": "Paid Protest News",
-      "description": "4 articles specifically about paid protesters.",
-      "probability": 72,
+      "description": "2 articles specifically about paid protesters.",
+      "probability": 56,
       "evidence": [
         {
           "type": "News",
-          "detail": "Fact-checking Trump's claim that anti-ICE protesters are 'paid agitators and insurrectionists'"
+          "detail": "Trump interrupted by protesters at Texas rally: 'They're paid by enemies of our nation'"
         },
         {
           "type": "News",
-          "detail": "Trump interrupted by protesters at Texas rally: 'They're paid by enemies of our nation'"
+          "detail": "EXCLUSIVE: Donald Trump Accused of Deploying 'Pathetic Dead Cat' Tactic After Claiming Protesters Ar"
         }
       ]
     }
   ],
   "timeline": [
+    {
+      "type": "news",
+      "title": "Trump interrupted by protesters at Texas rally: 'They're paid by enemies of our nation'",
+      "date": "2026-12-09T01:33:29.415572Z",
+      "sourceUrl": "https://www.msn.com/en-us/news/other/trump-interrupted-by-protesters-at-texas-rally-they-re-paid-by-enemies-of-our-nation/ar-AA2dPsv3?ocid=BingNewsVerp"
+    },
+    {
+      "type": "news",
+      "title": "Trump lashes out at protesters repeatedly disrupting Texas rally",
+      "date": "2026-12-09T01:33:29.415572Z",
+      "sourceUrl": "https://www.msn.com/en-us/news/news/trump-lashes-out-at-protesters-repeatedly-disrupting-texas-rally/ar-AA2dMmV2?ocid=BingNewsVerp"
+    },
+    {
+      "type": "news",
+      "title": "EXCLUSIVE: Donald Trump Accused of Deploying 'Pathetic Dead Cat' Tactic After Claiming Protesters Are Being Paid to Disrupt His Rallies",
+      "date": "2026-12-09T01:33:29.415572Z",
+      "sourceUrl": "https://radaronline.com/p/donald-trump-paid-protesters-heckle-political-trick/"
+    },
     {
       "type": "news",
       "title": "Fact-checking Trump's claim that anti-ICE protesters are 'paid agitators and insurrectionists'",
@@ -684,24 +702,6 @@
       "title": "Trump demands to know if woman at all his projects is paid protester",
       "date": "2026-11-25T11:56:55.452024Z",
       "sourceUrl": "https://www.msn.com/en-us/news/news/trump-demands-to-know-if-woman-at-all-his-projects-is-paid-protester/ar-AA2dyy2t?ocid=BingNewsVerp"
-    },
-    {
-      "type": "news",
-      "title": "Trump lashes out at protesters repeatedly disrupting Texas rally",
-      "date": "2026-11-25T11:56:55.452024Z",
-      "sourceUrl": "https://www.msn.com/en-ca/news/other/trump-lashes-out-at-protesters-repeatedly-disrupting-texas-rally/ar-AA2dMGXN?ocid=BingNewsVerp"
-    },
-    {
-      "type": "news",
-      "title": "Trump interrupted by protesters at Texas rally: 'They're paid by enemies of our nation'",
-      "date": "2026-11-25T11:56:55.452024Z",
-      "sourceUrl": "https://www.msn.com/en-us/news/politics/trump-interrupted-by-protesters-at-texas-rally-they-re-paid-by-enemies-of-our-nation/ar-AA2dPsv3?ocid=BingNewsVerp"
-    },
-    {
-      "type": "news",
-      "title": "Millionaire wages war on Saks with paid protesters after NYC mom was punched, kicked by customer \u2014 then fired",
-      "date": "2026-11-25T02:52:44.888440Z",
-      "sourceUrl": "https://www.msn.com/en-us/money/general/millionaire-wages-war-on-saks-with-paid-protesters-after-nyc-mom-was-punched-kicked-by-customer-then-fired/ar-AA2hHMNB"
     }
   ],
   "recentNews": [
@@ -927,380 +927,6 @@
     }
   ],
   "jobPostings": [
-    {
-      "type": "job_posting",
-      "source": "adzuna",
-      "title": "Director, Political Engagement \u2013 Southwest Region",
-      "company": "AIPAC",
-      "city": "US",
-      "state": "",
-      "url": "https://www.adzuna.com/details/5620913907?utm_medium=api&utm_source=a70fa881",
-      "date": "2026-12-07T14:31:49.865656Z",
-      "salary_min": 125000,
-      "salary_max": 165000,
-      "suspicion_score": 0,
-      "keywords": [
-        "political activist"
-      ],
-      "is_monitoring_entry": false
-    },
-    {
-      "type": "job_posting",
-      "source": "adzuna",
-      "title": "Sr. WW Specialist, Campaigns & Field Activations, Data & AI GTM",
-      "company": "Amazon",
-      "city": "US",
-      "state": "",
-      "url": "https://www.adzuna.com/land/ad/5866278793?se=evNh8Ery8RGBb9VsQpbW2Q&utm_medium=api&utm_source=a70fa881&v=056F88A99AE8ADA3B7CC59CB47C94E6E33292549",
-      "date": "2026-12-07T14:31:50.112242Z",
-      "salary_min": 168931.5,
-      "salary_max": 168931.5,
-      "suspicion_score": 0,
-      "keywords": [
-        "campaign field"
-      ],
-      "is_monitoring_entry": false
-    },
-    {
-      "type": "job_posting",
-      "source": "adzuna",
-      "title": "Field Marketing & Campaigns Manager",
-      "company": "PermitFlow",
-      "city": "US",
-      "state": "",
-      "url": "https://www.adzuna.com/land/ad/5936244744?se=evNh8Ery8RGBb9VsQpbW2Q&utm_medium=api&utm_source=a70fa881&v=94B952BD4C155321A93E04ADE35E8E54DE80E546",
-      "date": "2026-12-07T14:31:50.112352Z",
-      "salary_min": 120000,
-      "salary_max": 150000,
-      "suspicion_score": 0,
-      "keywords": [
-        "campaign field"
-      ],
-      "is_monitoring_entry": false
-    },
-    {
-      "type": "job_posting",
-      "source": "adzuna",
-      "title": "Field Service Technician",
-      "company": "BOMAG AMERICAS INC",
-      "city": "US",
-      "state": "",
-      "url": "https://www.adzuna.com/details/5979599364?utm_medium=api&utm_source=a70fa881",
-      "date": "2026-12-07T14:31:50.112385Z",
-      "salary_min": 64110.3,
-      "salary_max": 64110.3,
-      "suspicion_score": 0,
-      "keywords": [
-        "campaign field"
-      ],
-      "is_monitoring_entry": false
-    },
-    {
-      "type": "job_posting",
-      "source": "adzuna",
-      "title": "Southern Minnesota Congregational Organizer ISAIAH",
-      "company": "ISAIAH",
-      "city": "US",
-      "state": "",
-      "url": "https://www.adzuna.com/details/5977707772?utm_medium=api&utm_source=a70fa881",
-      "date": "2026-12-07T14:31:50.385562Z",
-      "salary_min": 104813.06,
-      "salary_max": 104813.06,
-      "suspicion_score": 0,
-      "keywords": [
-        "community organizer political"
-      ],
-      "is_monitoring_entry": false
-    },
-    {
-      "type": "job_posting",
-      "source": "adzuna",
-      "title": "Mobile Service Coordinator",
-      "company": "Coast Counties Truck & Equipment Company",
-      "city": "US",
-      "state": "",
-      "url": "https://www.adzuna.com/details/5993428203?utm_medium=api&utm_source=a70fa881",
-      "date": "2026-12-07T14:31:50.654114Z",
-      "salary_min": 60956.32,
-      "salary_max": 60956.32,
-      "suspicion_score": 0,
-      "keywords": [
-        "mobilization coordinator"
-      ],
-      "is_monitoring_entry": false
-    },
-    {
-      "type": "job_posting",
-      "source": "adzuna",
-      "title": "Mobility Coordinator",
-      "company": "Hertz",
-      "city": "US",
-      "state": "",
-      "url": "https://www.adzuna.com/details/5958278436?utm_medium=api&utm_source=a70fa881",
-      "date": "2026-12-07T14:31:50.654211Z",
-      "salary_min": 47840,
-      "salary_max": 47840,
-      "suspicion_score": 0,
-      "keywords": [
-        "mobilization coordinator"
-      ],
-      "is_monitoring_entry": false
-    },
-    {
-      "type": "job_posting",
-      "source": "adzuna",
-      "title": "Intake Coordinator for Mobile Unit",
-      "company": "New Season",
-      "city": "US",
-      "state": "",
-      "url": "https://www.adzuna.com/land/ad/5984894369?se=SC208Ery8RGsR4XBnalKWA&utm_medium=api&utm_source=a70fa881&v=AAC586FE200EB50A600F11D18F2026443C6B238A",
-      "date": "2026-12-07T14:31:50.654242Z",
-      "salary_min": 38951.86,
-      "salary_max": 38951.86,
-      "suspicion_score": 0,
-      "keywords": [
-        "mobilization coordinator"
-      ],
-      "is_monitoring_entry": false
-    },
-    {
-      "type": "job_posting",
-      "source": "adzuna",
-      "title": "Campaigns Director",
-      "company": "Resources Legacy Fund",
-      "city": "US",
-      "state": "",
-      "url": "https://www.adzuna.com/details/5976626906?utm_medium=api&utm_source=a70fa881",
-      "date": "2026-12-07T14:31:50.918686Z",
-      "salary_min": 120000,
-      "salary_max": 135000,
-      "suspicion_score": 0,
-      "keywords": [
-        "advocacy campaign"
-      ],
-      "is_monitoring_entry": false
-    },
-    {
-      "type": "job_posting",
-      "source": "adzuna",
-      "title": "Long-Term Grassroots Organizer: Community Health and Corporate Accountability",
-      "company": "Clean Water Action",
-      "city": "US",
-      "state": "",
-      "url": "https://www.adzuna.com/details/5961581092?utm_medium=api&utm_source=a70fa881",
-      "date": "2026-12-08T03:55:10.997021Z",
-      "salary_min": 48544.28,
-      "salary_max": 48544.28,
-      "suspicion_score": 30,
-      "keywords": [
-        "grassroots organizer"
-      ],
-      "is_monitoring_entry": false
-    },
-    {
-      "type": "job_posting",
-      "source": "adzuna",
-      "title": "PAID Fall/Winter 2026 Grassroots Organizer Internship: Community Health and Corporate Accountability",
-      "company": "Clean Water Action",
-      "city": "US",
-      "state": "",
-      "url": "https://www.adzuna.com/details/5961581103?utm_medium=api&utm_source=a70fa881",
-      "date": "2026-12-08T03:55:10.997040Z",
-      "salary_min": 57335.62,
-      "salary_max": 57335.62,
-      "suspicion_score": 30,
-      "keywords": [
-        "grassroots organizer"
-      ],
-      "is_monitoring_entry": false
-    },
-    {
-      "type": "job_posting",
-      "source": "adzuna",
-      "title": "Community Organizer",
-      "company": "Clean Water Action",
-      "city": "US",
-      "state": "",
-      "url": "https://www.adzuna.com/details/5986111632?utm_medium=api&utm_source=a70fa881",
-      "date": "2026-12-08T03:55:10.997057Z",
-      "salary_min": 58841.3,
-      "salary_max": 58841.3,
-      "suspicion_score": 20,
-      "keywords": [
-        "grassroots organizer"
-      ],
-      "is_monitoring_entry": false
-    },
-    {
-      "type": "job_posting",
-      "source": "adzuna",
-      "title": "Community Organizing Intern- (Unpaid)",
-      "company": "Anthropocene Alliance",
-      "city": "US",
-      "state": "",
-      "url": "https://www.adzuna.com/details/5805693739?utm_medium=api&utm_source=a70fa881",
-      "date": "2026-12-08T03:55:10.997121Z",
-      "salary_min": 50332.12,
-      "salary_max": 50332.12,
-      "suspicion_score": 10,
-      "keywords": [
-        "grassroots organizer"
-      ],
-      "is_monitoring_entry": false
-    },
-    {
-      "type": "job_posting",
-      "source": "adzuna",
-      "title": "Community Organizing Intern",
-      "company": "Anthropocene Alliance",
-      "city": "US",
-      "state": "",
-      "url": "https://www.adzuna.com/details/5805857150?utm_medium=api&utm_source=a70fa881",
-      "date": "2026-12-08T03:55:10.997135Z",
-      "salary_min": 45310.94,
-      "salary_max": 45310.94,
-      "suspicion_score": 10,
-      "keywords": [
-        "grassroots organizer"
-      ],
-      "is_monitoring_entry": false
-    },
-    {
-      "type": "job_posting",
-      "source": "adzuna",
-      "title": "Political Affairs Representative",
-      "company": "UNAC",
-      "city": "US",
-      "state": "",
-      "url": "https://www.adzuna.com/details/5846394048?utm_medium=api&utm_source=a70fa881",
-      "date": "2026-12-08T03:55:11.369369Z",
-      "salary_min": 94254.38,
-      "salary_max": 94254.38,
-      "suspicion_score": 10,
-      "keywords": [
-        "political activist"
-      ],
-      "is_monitoring_entry": false
-    },
-    {
-      "type": "job_posting",
-      "source": "adzuna",
-      "title": "Political Organizer, SEIU Local 1199",
-      "company": "Current SEIU",
-      "city": "US",
-      "state": "",
-      "url": "https://www.adzuna.com/details/5561467572?utm_medium=api&utm_source=a70fa881",
-      "date": "2026-12-08T03:55:11.369476Z",
-      "salary_min": 81426,
-      "salary_max": 81426,
-      "suspicion_score": 10,
-      "keywords": [
-        "political activist"
-      ],
-      "is_monitoring_entry": false
-    },
-    {
-      "type": "job_posting",
-      "source": "adzuna",
-      "title": "Office Coordinator",
-      "company": "DEMOCRATIC SOCIALISTS OF AMERICA",
-      "city": "US",
-      "state": "",
-      "url": "https://www.adzuna.com/details/5977274074?utm_medium=api&utm_source=a70fa881",
-      "date": "2026-12-08T03:55:11.369521Z",
-      "salary_min": 65500,
-      "salary_max": 65500,
-      "suspicion_score": 10,
-      "keywords": [
-        "political activist"
-      ],
-      "is_monitoring_entry": false
-    },
-    {
-      "type": "job_posting",
-      "source": "adzuna",
-      "title": "Community and Advocacy Organizer",
-      "company": "NC Association of Ed",
-      "city": "US",
-      "state": "",
-      "url": "https://www.adzuna.com/details/4811113387?utm_medium=api&utm_source=a70fa881",
-      "date": "2026-12-08T03:55:11.980745Z",
-      "salary_min": 62914,
-      "salary_max": 62914,
-      "suspicion_score": 10,
-      "keywords": [
-        "community organizer political"
-      ],
-      "is_monitoring_entry": false
-    },
-    {
-      "type": "job_posting",
-      "source": "adzuna",
-      "title": "Youth Mobilization Coordinator",
-      "company": "Planned Parenthood Great Rivers",
-      "city": "US",
-      "state": "",
-      "url": "https://www.adzuna.com/details/5953830200?utm_medium=api&utm_source=a70fa881",
-      "date": "2026-12-08T03:55:12.267503Z",
-      "salary_min": 37440,
-      "salary_max": 55120,
-      "suspicion_score": 10,
-      "keywords": [
-        "mobilization coordinator"
-      ],
-      "is_monitoring_entry": false
-    },
-    {
-      "type": "job_posting",
-      "source": "adzuna",
-      "title": "Advocacy Campaigns Manager - West",
-      "company": "Constellation",
-      "city": "US",
-      "state": "",
-      "url": "https://www.adzuna.com/land/ad/5859204810?se=0C06K7vy8RGIp-gOppKEZg&utm_medium=api&utm_source=a70fa881&v=80B757C3E388432A572A7B67493EB7442F2F2923",
-      "date": "2026-12-08T03:55:12.456564Z",
-      "salary_min": 80354.45,
-      "salary_max": 80354.45,
-      "suspicion_score": 10,
-      "keywords": [
-        "advocacy campaign"
-      ],
-      "is_monitoring_entry": false
-    },
-    {
-      "type": "job_posting",
-      "source": "adzuna",
-      "title": "Technology Solutions Specialist",
-      "company": "TSG - The Sheridan Group",
-      "city": "US",
-      "state": "",
-      "url": "https://www.adzuna.com/land/ad/5984712259?se=0C06K7vy8RGIp-gOppKEZg&utm_medium=api&utm_source=a70fa881&v=7860848502ADE7166D90B3D7ACADFCC8381DCC73",
-      "date": "2026-12-08T03:55:12.456638Z",
-      "salary_min": 75000,
-      "salary_max": 98000,
-      "suspicion_score": 10,
-      "keywords": [
-        "advocacy campaign"
-      ],
-      "is_monitoring_entry": false
-    },
-    {
-      "type": "job_posting",
-      "source": "adzuna",
-      "title": "Vice President, Field Campaign, Heart Walk and CycleNation",
-      "company": "American Heart Association",
-      "city": "US",
-      "state": "",
-      "url": "https://www.adzuna.com/details/5981922862?utm_medium=api&utm_source=a70fa881",
-      "date": "2026-12-08T03:55:11.720604Z",
-      "salary_min": 199508.34,
-      "salary_max": 199508.34,
-      "suspicion_score": 5,
-      "keywords": [
-        "campaign field"
-      ],
-      "is_monitoring_entry": false
-    },
     {
       "type": "job_posting",
       "source": "adzuna",
@@ -1776,6 +1402,380 @@
         "community organizer political"
       ],
       "is_monitoring_entry": false
+    },
+    {
+      "type": "job_posting",
+      "source": "adzuna",
+      "title": "Paid Political Canvasser",
+      "company": "Grossman Solutions",
+      "city": "US",
+      "state": "",
+      "url": "https://www.adzuna.com/details/5936152714?utm_medium=api&utm_source=a70fa881",
+      "date": "2026-12-09T01:33:22.756962Z",
+      "salary_min": 74625.09,
+      "salary_max": 74625.09,
+      "suspicion_score": 10,
+      "keywords": [
+        "canvasser political"
+      ],
+      "is_monitoring_entry": false
+    },
+    {
+      "type": "job_posting",
+      "source": "adzuna",
+      "title": "Political Canvasser - General Interest Form",
+      "company": "North Shore Strategies",
+      "city": "US",
+      "state": "",
+      "url": "https://www.adzuna.com/details/5801580900?utm_medium=api&utm_source=a70fa881",
+      "date": "2026-12-09T01:33:22.757087Z",
+      "salary_min": 79733.23,
+      "salary_max": 79733.23,
+      "suspicion_score": 10,
+      "keywords": [
+        "canvasser political"
+      ],
+      "is_monitoring_entry": false
+    },
+    {
+      "type": "job_posting",
+      "source": "adzuna",
+      "title": "Door-to-Door Liquor License Petitioning",
+      "company": "Oedipus Petitioning LLC",
+      "city": "US",
+      "state": "",
+      "url": "https://www.adzuna.com/land/ad/5992933930?se=in-WhXDz8RGcT7Jj0Q5L8A&utm_medium=api&utm_source=a70fa881&v=4CF36B3B8654B0638436A6AEA95A221F53EA2F59",
+      "date": "2026-12-09T01:33:22.971996Z",
+      "salary_min": 70211.1,
+      "salary_max": 70211.1,
+      "suspicion_score": 10,
+      "keywords": [
+        "petition signature"
+      ],
+      "is_monitoring_entry": false
+    },
+    {
+      "type": "job_posting",
+      "source": "adzuna",
+      "title": "Grassroots Organizer (Fresno)",
+      "company": "Planned Parenthood Mar Monte Careers",
+      "city": "US",
+      "state": "",
+      "url": "https://www.adzuna.com/details/5927260773?utm_medium=api&utm_source=a70fa881",
+      "date": "2026-12-09T01:33:23.187434Z",
+      "salary_min": 71760,
+      "salary_max": 78936,
+      "suspicion_score": 10,
+      "keywords": [
+        "grassroots organizer"
+      ],
+      "is_monitoring_entry": false
+    },
+    {
+      "type": "job_posting",
+      "source": "adzuna",
+      "title": "Community Organizing Intern - Part-Time (Unpaid)",
+      "company": "Anthropocene Alliance",
+      "city": "US",
+      "state": "",
+      "url": "https://www.adzuna.com/details/5805935390?utm_medium=api&utm_source=a70fa881",
+      "date": "2026-12-09T01:33:23.187585Z",
+      "salary_min": 45261.84,
+      "salary_max": 45261.84,
+      "suspicion_score": 10,
+      "keywords": [
+        "grassroots organizer"
+      ],
+      "is_monitoring_entry": false
+    },
+    {
+      "type": "job_posting",
+      "source": "adzuna",
+      "title": "Regional Party Services Manager",
+      "company": "Texas Democratic Party",
+      "city": "US",
+      "state": "",
+      "url": "https://www.adzuna.com/details/5846888351?utm_medium=api&utm_source=a70fa881",
+      "date": "2026-12-09T01:33:23.989759Z",
+      "salary_min": 70000,
+      "salary_max": 70000,
+      "suspicion_score": 10,
+      "keywords": [
+        "community organizer political"
+      ],
+      "is_monitoring_entry": false
+    },
+    {
+      "type": "job_posting",
+      "source": "adzuna",
+      "title": "Advocacy Campaigns Manager - West",
+      "company": "Constellation",
+      "city": "US",
+      "state": "",
+      "url": "https://www.adzuna.com/land/ad/5859204810?se=PHiBhnDz8RGCGYG5d3uAOA&utm_medium=api&utm_source=a70fa881&v=80B757C3E388432A572A7B67493EB7442F2F2923",
+      "date": "2026-12-09T01:33:24.505227Z",
+      "salary_min": 80354.45,
+      "salary_max": 80354.45,
+      "suspicion_score": 10,
+      "keywords": [
+        "advocacy campaign"
+      ],
+      "is_monitoring_entry": false
+    },
+    {
+      "type": "job_posting",
+      "source": "adzuna",
+      "title": "Technology Solutions Specialist",
+      "company": "TSG - The Sheridan Group",
+      "city": "US",
+      "state": "",
+      "url": "https://www.adzuna.com/land/ad/5984712259?se=PHiBhnDz8RGCGYG5d3uAOA&utm_medium=api&utm_source=a70fa881&v=7860848502ADE7166D90B3D7ACADFCC8381DCC73",
+      "date": "2026-12-09T01:33:24.505306Z",
+      "salary_min": 75000,
+      "salary_max": 98000,
+      "suspicion_score": 10,
+      "keywords": [
+        "advocacy campaign"
+      ],
+      "is_monitoring_entry": false
+    },
+    {
+      "type": "job_posting",
+      "source": "adzuna",
+      "title": "Vice President, Field Campaign, Heart Walk and CycleNation",
+      "company": "American Heart Association",
+      "city": "US",
+      "state": "",
+      "url": "https://www.adzuna.com/details/5978612379?utm_medium=api&utm_source=a70fa881",
+      "date": "2026-12-09T01:33:23.722706Z",
+      "salary_min": 180481.92,
+      "salary_max": 180481.92,
+      "suspicion_score": 5,
+      "keywords": [
+        "campaign field"
+      ],
+      "is_monitoring_entry": false
+    },
+    {
+      "type": "job_posting",
+      "source": "adzuna",
+      "title": "Field Marketing Manager",
+      "company": "Erie Home",
+      "city": "US",
+      "state": "",
+      "url": "https://www.adzuna.com/details/5983701187?utm_medium=api&utm_source=a70fa881",
+      "date": "2026-12-09T01:33:22.757023Z",
+      "salary_min": 102767.66,
+      "salary_max": 102767.66,
+      "suspicion_score": 0,
+      "keywords": [
+        "canvasser political"
+      ],
+      "is_monitoring_entry": false
+    },
+    {
+      "type": "job_posting",
+      "source": "adzuna",
+      "title": "Pro Se Law Clerk - Staff Attorney (Corpus Christi)",
+      "company": "U.S. District Court, Southern District of Texas",
+      "city": "US",
+      "state": "",
+      "url": "https://www.adzuna.com/land/ad/5907756685?se=in-WhXDz8RGcT7Jj0Q5L8A&utm_medium=api&utm_source=a70fa881&v=F00B6549DF3BCA2EC92FB34481CC4982BB90AAA9",
+      "date": "2026-12-09T01:33:22.972022Z",
+      "salary_min": 75042,
+      "salary_max": 164310,
+      "suspicion_score": 0,
+      "keywords": [
+        "petition signature"
+      ],
+      "is_monitoring_entry": false
+    },
+    {
+      "type": "job_posting",
+      "source": "adzuna",
+      "title": "Pro Se Law Clerk - Staff Attorney (Laredo)",
+      "company": "U.S. District Court, Southern District of Texas",
+      "city": "US",
+      "state": "",
+      "url": "https://www.adzuna.com/land/ad/5917084915?se=in-WhXDz8RGcT7Jj0Q5L8A&utm_medium=api&utm_source=a70fa881&v=4FD1C9AE4022C5F1135552CA2B1CDF0CE90ED58C",
+      "date": "2026-12-09T01:33:22.972047Z",
+      "salary_min": 86123,
+      "salary_max": 188573,
+      "suspicion_score": 0,
+      "keywords": [
+        "petition signature"
+      ],
+      "is_monitoring_entry": false
+    },
+    {
+      "type": "job_posting",
+      "source": "adzuna",
+      "title": "Pro Se Law Clerk - Staff Attorney (Houston)",
+      "company": "U.S. District Court, Southern District of Texas",
+      "city": "US",
+      "state": "",
+      "url": "https://www.adzuna.com/land/ad/5989350533?se=in-WhXDz8RGcT7Jj0Q5L8A&utm_medium=api&utm_source=a70fa881&v=FF4D59296BBA84B0DF1D84C062943AF5D7C62B4A",
+      "date": "2026-12-09T01:33:22.972071Z",
+      "salary_min": 86123,
+      "salary_max": 188573,
+      "suspicion_score": 0,
+      "keywords": [
+        "petition signature"
+      ],
+      "is_monitoring_entry": false
+    },
+    {
+      "type": "job_posting",
+      "source": "adzuna",
+      "title": "Executive Pastry Chef",
+      "company": "Global Gourmet Catering",
+      "city": "US",
+      "state": "",
+      "url": "https://www.adzuna.com/details/5966355833?utm_medium=api&utm_source=a70fa881",
+      "date": "2026-12-09T01:33:22.972093Z",
+      "salary_min": 150000,
+      "salary_max": 200000,
+      "suspicion_score": 0,
+      "keywords": [
+        "petition signature"
+      ],
+      "is_monitoring_entry": false
+    },
+    {
+      "type": "job_posting",
+      "source": "adzuna",
+      "title": "Pro Se Staff Attorney",
+      "company": "U.S. District Court",
+      "city": "US",
+      "state": "",
+      "url": "https://www.adzuna.com/land/ad/5882465072?se=in-WhXDz8RGcT7Jj0Q5L8A&utm_medium=api&utm_source=a70fa881&v=4CA79998984B6D970BAA0658D54ED15939130C7C",
+      "date": "2026-12-09T01:33:22.972136Z",
+      "salary_min": 91205,
+      "salary_max": 171043,
+      "suspicion_score": 0,
+      "keywords": [
+        "petition signature"
+      ],
+      "is_monitoring_entry": false
+    },
+    {
+      "type": "job_posting",
+      "source": "adzuna",
+      "title": "Director of Community Organizing and Coalitions",
+      "company": "Issue One",
+      "city": "US",
+      "state": "",
+      "url": "https://www.adzuna.com/details/5871760419?utm_medium=api&utm_source=a70fa881",
+      "date": "2026-12-09T01:33:23.187560Z",
+      "salary_min": 120000,
+      "salary_max": 130000,
+      "suspicion_score": 0,
+      "keywords": [
+        "grassroots organizer"
+      ],
+      "is_monitoring_entry": false
+    },
+    {
+      "type": "job_posting",
+      "source": "adzuna",
+      "title": "Sr. WW Specialist, Campaigns & Field Activations, Data & AI GTM",
+      "company": "Amazon",
+      "city": "US",
+      "state": "",
+      "url": "https://www.adzuna.com/land/ad/5866278793?se=wmoEhnDz8RG5LuTRLCjNPg&utm_medium=api&utm_source=a70fa881&v=056F88A99AE8ADA3B7CC59CB47C94E6E33292549",
+      "date": "2026-12-09T01:33:23.722521Z",
+      "salary_min": 168931.5,
+      "salary_max": 168931.5,
+      "suspicion_score": 0,
+      "keywords": [
+        "campaign field"
+      ],
+      "is_monitoring_entry": false
+    },
+    {
+      "type": "job_posting",
+      "source": "adzuna",
+      "title": "Field Marketing & Campaigns Manager",
+      "company": "PermitFlow",
+      "city": "US",
+      "state": "",
+      "url": "https://www.adzuna.com/land/ad/5936244744?se=wmoEhnDz8RG5LuTRLCjNPg&utm_medium=api&utm_source=a70fa881&v=94B952BD4C155321A93E04ADE35E8E54DE80E546",
+      "date": "2026-12-09T01:33:23.722682Z",
+      "salary_min": 120000,
+      "salary_max": 150000,
+      "suspicion_score": 0,
+      "keywords": [
+        "campaign field"
+      ],
+      "is_monitoring_entry": false
+    },
+    {
+      "type": "job_posting",
+      "source": "adzuna",
+      "title": "Mobile Service Coordinator",
+      "company": "Coast Counties Truck & Equipment Company",
+      "city": "US",
+      "state": "",
+      "url": "https://www.adzuna.com/land/ad/5984635706?se=PqtbhnDz8RGDc8eY4TavbQ&utm_medium=api&utm_source=a70fa881&v=E2EBD97AC121952EF55DECD4F6F16490EB549631",
+      "date": "2026-12-09T01:33:24.290575Z",
+      "salary_min": 57000,
+      "salary_max": 71000,
+      "suspicion_score": 0,
+      "keywords": [
+        "mobilization coordinator"
+      ],
+      "is_monitoring_entry": false
+    },
+    {
+      "type": "job_posting",
+      "source": "adzuna",
+      "title": "Global Mobility Coordinator",
+      "company": "Intrepid Global Solutions",
+      "city": "US",
+      "state": "",
+      "url": "https://www.adzuna.com/details/5944113940?utm_medium=api&utm_source=a70fa881",
+      "date": "2026-12-09T01:33:24.290762Z",
+      "salary_min": 85726.01,
+      "salary_max": 85726.01,
+      "suspicion_score": 0,
+      "keywords": [
+        "mobilization coordinator"
+      ],
+      "is_monitoring_entry": false
+    },
+    {
+      "type": "job_posting",
+      "source": "adzuna",
+      "title": "Statewide Economic Mobility Coordinator - Rural THRIVE",
+      "company": "Tennessee Voices For Children, Inc.",
+      "city": "US",
+      "state": "",
+      "url": "https://www.adzuna.com/details/5988827575?utm_medium=api&utm_source=a70fa881",
+      "date": "2026-12-09T01:33:24.290786Z",
+      "salary_min": 88974.98,
+      "salary_max": 88974.98,
+      "suspicion_score": 0,
+      "keywords": [
+        "mobilization coordinator"
+      ],
+      "is_monitoring_entry": false
+    },
+    {
+      "type": "job_posting",
+      "source": "adzuna",
+      "title": "Hospital Program & Mobile Operations Coordinator",
+      "company": "Parsons Corporation",
+      "city": "US",
+      "state": "",
+      "url": "https://www.adzuna.com/land/ad/5817048208?se=PqtbhnDz8RGDc8eY4TavbQ&utm_medium=api&utm_source=a70fa881&v=39E55F411B528799C62E98337F4D0E1180F110A6",
+      "date": "2026-12-09T01:33:24.290811Z",
+      "salary_min": 85497.97,
+      "salary_max": 85497.97,
+      "suspicion_score": 0,
+      "keywords": [
+        "mobilization coordinator"
+      ],
+      "is_monitoring_entry": false
     }
   ],
   "jobPostingPatterns": {
@@ -1785,389 +1785,383 @@
     {
       "type": "independent_expenditure",
       "source": "fec",
-      "committee_id": "C00448696",
-      "committee_name": "SENATE CONSERVATIVES FUND",
-      "amount": 384.62,
-      "date": "2026-11-21",
-      "state": "AL"
+      "committee_id": "C00958744",
+      "committee_name": "GROWUSA",
+      "amount": 16602.4,
+      "date": "2026-12-03",
+      "state": "CA"
     },
     {
       "type": "independent_expenditure",
       "source": "fec",
-      "committee_id": "C00448696",
-      "committee_name": "SENATE CONSERVATIVES FUND",
-      "amount": 384.62,
-      "date": "2026-11-21",
-      "state": "AL"
+      "committee_id": "C00958744",
+      "committee_name": "GROWUSA",
+      "amount": 16602.4,
+      "date": "2026-12-03",
+      "state": "CA"
     },
     {
       "type": "independent_expenditure",
       "source": "fec",
-      "committee_id": "C00797340",
-      "committee_name": "BLUE CD2 NEW MEXICO USA",
-      "amount": 5250.0,
-      "date": "2026-11-20",
-      "state": "NM"
+      "committee_id": "C00956250",
+      "committee_name": "FREEDOM HORIZON PAC",
+      "amount": 840.0,
+      "date": "2026-12-01",
+      "state": "CA"
     },
     {
       "type": "independent_expenditure",
       "source": "fec",
-      "committee_id": "C00487470",
-      "committee_name": "CLUB FOR GROWTH ACTION",
-      "amount": 81639.1,
-      "date": "2026-11-19",
+      "committee_id": "C00956250",
+      "committee_name": "FREEDOM HORIZON PAC",
+      "amount": 360.0,
+      "date": "2026-12-01",
+      "state": "CA"
+    },
+    {
+      "type": "independent_expenditure",
+      "source": "fec",
+      "committee_id": "C90023300",
+      "committee_name": "STAND UP FOR SCIENCE",
+      "amount": 200.0,
+      "date": "2026-11-25",
+      "state": "TN"
+    },
+    {
+      "type": "independent_expenditure",
+      "source": "fec",
+      "committee_id": "C00942144",
+      "committee_name": "BAYOU CONSERVATIVE ALLIANCE",
+      "amount": 5000.0,
+      "date": "2026-11-24",
       "state": "LA"
     },
     {
       "type": "independent_expenditure",
       "source": "fec",
-      "committee_id": "C00487470",
-      "committee_name": "CLUB FOR GROWTH ACTION",
-      "amount": 1500.0,
-      "date": "2026-11-19",
+      "committee_id": "C00942144",
+      "committee_name": "BAYOU CONSERVATIVE ALLIANCE",
+      "amount": 5000.0,
+      "date": "2026-11-24",
       "state": "LA"
     },
     {
       "type": "independent_expenditure",
       "source": "fec",
-      "committee_id": "C00930321",
-      "committee_name": "NEIGHBOR VOICES PAC",
-      "amount": 0.67,
-      "date": "2026-11-16",
-      "state": "OH"
+      "committee_id": "C00942144",
+      "committee_name": "BAYOU CONSERVATIVE ALLIANCE",
+      "amount": 67500.0,
+      "date": "2026-11-24",
+      "state": "LA"
     },
     {
       "type": "independent_expenditure",
       "source": "fec",
-      "committee_id": "C00930321",
-      "committee_name": "NEIGHBOR VOICES PAC",
-      "amount": 0.67,
-      "date": "2026-11-16",
-      "state": "OH"
+      "committee_id": "C00942144",
+      "committee_name": "BAYOU CONSERVATIVE ALLIANCE",
+      "amount": 67500.0,
+      "date": "2026-11-24",
+      "state": "LA"
     },
     {
       "type": "independent_expenditure",
       "source": "fec",
-      "committee_id": "C00930321",
-      "committee_name": "NEIGHBOR VOICES PAC",
-      "amount": 0.67,
-      "date": "2026-11-16",
-      "state": "OH"
+      "committee_id": "C00552851",
+      "committee_name": "FREEDOM CAUCUS FUND",
+      "amount": 18500.0,
+      "date": "2026-11-24",
+      "state": "LA"
     },
     {
       "type": "independent_expenditure",
       "source": "fec",
-      "committee_id": "C00930321",
-      "committee_name": "NEIGHBOR VOICES PAC",
-      "amount": 0.67,
-      "date": "2026-11-16",
-      "state": "OH"
+      "committee_id": "C00942144",
+      "committee_name": "BAYOU CONSERVATIVE ALLIANCE",
+      "amount": 110379.0,
+      "date": "2026-11-23",
+      "state": "LA"
     },
     {
       "type": "independent_expenditure",
       "source": "fec",
-      "committee_id": "C00930321",
-      "committee_name": "NEIGHBOR VOICES PAC",
-      "amount": 0.67,
-      "date": "2026-11-16",
-      "state": "OH"
+      "committee_id": "C00942144",
+      "committee_name": "BAYOU CONSERVATIVE ALLIANCE",
+      "amount": 110379.0,
+      "date": "2026-11-23",
+      "state": "LA"
     },
     {
       "type": "independent_expenditure",
       "source": "fec",
-      "committee_id": "C00930321",
-      "committee_name": "NEIGHBOR VOICES PAC",
-      "amount": 0.67,
-      "date": "2026-11-16",
-      "state": "OH"
+      "committee_id": "C00640300",
+      "committee_name": "ACTIVATE AMERICA",
+      "amount": 3700.0,
+      "date": "2026-11-23",
+      "state": "LA"
     },
     {
       "type": "independent_expenditure",
       "source": "fec",
-      "committee_id": "C00930321",
-      "committee_name": "NEIGHBOR VOICES PAC",
-      "amount": 15.0,
-      "date": "2026-11-16",
-      "state": "CO"
+      "committee_id": "C00640300",
+      "committee_name": "ACTIVATE AMERICA",
+      "amount": 3886.0,
+      "date": "2026-11-23",
+      "state": "LA"
+    },
+    {
+      "type": "independent_expenditure",
+      "source": "fec",
+      "committee_id": "C00945303",
+      "committee_name": "SF FOR ALL",
+      "amount": 2275.16,
+      "date": "2026-11-19",
+      "state": "CA"
+    },
+    {
+      "type": "independent_expenditure",
+      "source": "fec",
+      "committee_id": "C00945303",
+      "committee_name": "SF FOR ALL",
+      "amount": 650.05,
+      "date": "2026-11-19",
+      "state": "CA"
+    },
+    {
+      "type": "independent_expenditure",
+      "source": "fec",
+      "committee_id": "C00945303",
+      "committee_name": "SF FOR ALL",
+      "amount": 15691.21,
+      "date": "2026-11-19",
+      "state": "CA"
+    },
+    {
+      "type": "independent_expenditure",
+      "source": "fec",
+      "committee_id": "C00945303",
+      "committee_name": "SF FOR ALL",
+      "amount": 23150.21,
+      "date": "2026-11-19",
+      "state": "CA"
     },
     {
       "type": "new_committee",
       "source": "fec",
-      "committee_id": "C00800117",
-      "name": "OUR CONSERVATIVE ROOTS",
-      "committee_type": "O",
-      "first_file_date": "2026-12-07",
-      "state": "OH",
+      "committee_id": "C00800097",
+      "name": "THE SOUTH GOT SOMETHING TO SAY PAC",
+      "committee_type": "V",
+      "first_file_date": "2026-12-03",
+      "state": "NC",
       "city": null
     },
     {
       "type": "new_committee",
       "source": "fec",
-      "committee_id": "C00800114",
-      "name": "CHANGE FLAGS",
+      "committee_id": "C00800091",
+      "name": "INTEGRITY FOR ALL",
       "committee_type": "O",
-      "first_file_date": "2026-12-07",
+      "first_file_date": "2026-12-02",
       "state": "NJ",
       "city": null
     },
     {
       "type": "new_committee",
       "source": "fec",
-      "committee_id": "C00800116",
-      "name": "CONSERVATIVES FOR CHANGE",
-      "committee_type": "O",
-      "first_file_date": "2026-12-07",
-      "state": "WI",
-      "city": null
-    },
-    {
-      "type": "new_committee",
-      "source": "fec",
-      "committee_id": "C00800113",
-      "name": "NO TO AOC, INC.",
-      "committee_type": "O",
-      "first_file_date": "2026-12-06",
-      "state": "MA",
-      "city": null
-    },
-    {
-      "type": "new_committee",
-      "source": "fec",
-      "committee_id": "C00800083",
-      "name": "60 SEAT SENATE FUND",
+      "committee_id": "C00800076",
+      "name": "DEFEAT FETTERMAN PAC",
       "committee_type": "V",
-      "first_file_date": "2026-12-01",
-      "state": "VA",
+      "first_file_date": "2026-11-27",
+      "state": "IL",
       "city": null
     },
     {
       "type": "new_committee",
       "source": "fec",
-      "committee_id": "C00800089",
-      "name": "LASTPAC",
+      "committee_id": "C00800070",
+      "name": "SOVEREIGNTY PAC",
       "committee_type": "O",
-      "first_file_date": "2026-12-01",
-      "state": "WI",
-      "city": null
-    },
-    {
-      "type": "new_committee",
-      "source": "fec",
-      "committee_id": "C00800085",
-      "name": "HOME STATE LEADERSHIP FUND",
-      "committee_type": "O",
-      "first_file_date": "2026-12-01",
-      "state": "WI",
-      "city": null
-    },
-    {
-      "type": "new_committee",
-      "source": "fec",
-      "committee_id": "C00800087",
-      "name": "REPUBLIC FUTURE PAC",
-      "committee_type": "O",
-      "first_file_date": "2026-12-01",
-      "state": "WI",
-      "city": null
-    },
-    {
-      "type": "new_committee",
-      "source": "fec",
-      "committee_id": "C00800082",
-      "name": "1832 PAC",
-      "committee_type": "O",
-      "first_file_date": "2026-11-30",
-      "state": "VA",
-      "city": null
-    },
-    {
-      "type": "new_committee",
-      "source": "fec",
-      "committee_id": "C00800072",
-      "name": "TRUMP 2028",
-      "committee_type": "O",
-      "first_file_date": "2026-11-26",
-      "state": "DC",
-      "city": null
-    },
-    {
-      "type": "new_committee",
-      "source": "fec",
-      "committee_id": "C00800064",
-      "name": "JENSEN 4 AMERICA",
-      "committee_type": "O",
-      "first_file_date": "2026-11-23",
-      "state": "CO",
-      "city": null
-    },
-    {
-      "type": "new_committee",
-      "source": "fec",
-      "committee_id": "C00800058",
-      "name": "RED BIRD PAC",
-      "committee_type": "V",
-      "first_file_date": "2026-11-23",
-      "state": "VA",
-      "city": null
-    },
-    {
-      "type": "new_committee",
-      "source": "fec",
-      "committee_id": "C00800062",
-      "name": "OHIO FIRST PATRIOTS",
-      "committee_type": "O",
-      "first_file_date": "2026-11-23",
-      "state": "OH",
-      "city": null
-    },
-    {
-      "type": "new_committee",
-      "source": "fec",
-      "committee_id": "C00800056",
-      "name": "MDCSPAC",
-      "committee_type": "O",
-      "first_file_date": "2026-11-23",
-      "state": "MI",
-      "city": null
-    },
-    {
-      "type": "new_committee",
-      "source": "fec",
-      "committee_id": "C00800055",
-      "name": "DRAFT BYNUM FOR SENATE",
-      "committee_type": "O",
-      "first_file_date": "2026-11-22",
-      "state": "CA",
-      "city": null
-    },
-    {
-      "type": "new_committee",
-      "source": "fec",
-      "committee_id": "C00800053",
-      "name": "ONE PERSON ONE VOTE",
-      "committee_type": "O",
-      "first_file_date": "2026-11-21",
-      "state": "CO",
-      "city": null
-    },
-    {
-      "type": "new_committee",
-      "source": "fec",
-      "committee_id": "C00800039",
-      "name": "VOTE PEACE",
-      "committee_type": "O",
-      "first_file_date": "2026-11-19",
-      "state": "CA",
-      "city": null
-    },
-    {
-      "type": "new_committee",
-      "source": "fec",
-      "committee_id": "C00800020",
-      "name": "VOICE OF TOMORROW",
-      "committee_type": "O",
-      "first_file_date": "2026-11-17",
-      "state": "NJ",
-      "city": null
-    },
-    {
-      "type": "new_committee",
-      "source": "fec",
-      "committee_id": "C00800014",
-      "name": "REVELATION 13 15-18",
-      "committee_type": "O",
-      "first_file_date": "2026-11-16",
+      "first_file_date": "2026-11-25",
       "state": "GA",
       "city": null
     },
     {
       "type": "new_committee",
       "source": "fec",
-      "committee_id": "C00800007",
-      "name": "RUN KAMALA RUN PAC",
+      "committee_id": "C00800069",
+      "name": "AT YOUR SERVICE PAC",
       "committee_type": "U",
-      "first_file_date": "2026-11-16",
-      "state": "NY",
-      "city": null
-    },
-    {
-      "type": "new_committee",
-      "source": "fec",
-      "committee_id": "C00800016",
-      "name": "BLUEGRASS FREEDOM FUND, INC.",
-      "committee_type": "O",
-      "first_file_date": "2026-11-16",
-      "state": "GA",
-      "city": null
-    },
-    {
-      "type": "new_committee",
-      "source": "fec",
-      "committee_id": "C00800015",
-      "name": "TIME FOR CHOOSING",
-      "committee_type": "O",
-      "first_file_date": "2026-11-16",
-      "state": "VA",
-      "city": null
-    },
-    {
-      "type": "new_committee",
-      "source": "fec",
-      "committee_id": "C00964791",
-      "name": "SENTINEL ACTION DEFENSE FUND, INC.",
-      "committee_type": "O",
-      "first_file_date": "2026-11-06",
-      "state": "DC",
-      "city": null
-    },
-    {
-      "type": "new_committee",
-      "source": "fec",
-      "committee_id": "C00964825",
-      "name": "RUN AOC",
-      "committee_type": "V",
-      "first_file_date": "2026-11-06",
-      "state": "DC",
-      "city": null
-    },
-    {
-      "type": "new_committee",
-      "source": "fec",
-      "committee_id": "C00964809",
-      "name": "RECLAIM CUBA PAC",
-      "committee_type": "V",
-      "first_file_date": "2026-11-06",
+      "first_file_date": "2026-11-25",
       "state": "FL",
       "city": null
     },
     {
       "type": "new_committee",
       "source": "fec",
-      "committee_id": "C00964734",
-      "name": "RUN RO DRAFT COMMITTEE",
-      "committee_type": "U",
-      "first_file_date": "2026-11-05",
-      "state": "NY",
+      "committee_id": "C00800032",
+      "name": "TEAM PETE PAC",
+      "committee_type": "V",
+      "first_file_date": "2026-11-19",
+      "state": "NJ",
       "city": null
     },
     {
       "type": "new_committee",
       "source": "fec",
-      "committee_id": "C00964726",
-      "name": "NEVER SCARED PAC",
+      "committee_id": "C00800033",
+      "name": "NEW PROGRESSIVE ERA PAC",
+      "committee_type": "O",
+      "first_file_date": "2026-11-19",
+      "state": "WA",
+      "city": null
+    },
+    {
+      "type": "new_committee",
+      "source": "fec",
+      "committee_id": "C00800019",
+      "name": "KENTUCKY FREEDOM PAC",
+      "committee_type": "O",
+      "first_file_date": "2026-11-17",
+      "state": "GA",
+      "city": null
+    },
+    {
+      "type": "new_committee",
+      "source": "fec",
+      "committee_id": "C00800005",
+      "name": "EXODUS PAC",
+      "committee_type": "O",
+      "first_file_date": "2026-11-15",
+      "state": "MI",
+      "city": null
+    },
+    {
+      "type": "new_committee",
+      "source": "fec",
+      "committee_id": "C00800002",
+      "name": "UNDERDOG PAC",
       "committee_type": "V",
-      "first_file_date": "2026-11-05",
+      "first_file_date": "2026-11-14",
+      "state": "MI",
+      "city": null
+    },
+    {
+      "type": "new_committee",
+      "source": "fec",
+      "committee_id": "C00965186",
+      "name": "FRIENDS OF FURIN",
+      "committee_type": "U",
+      "first_file_date": "2026-11-13",
+      "state": "FL",
+      "city": null
+    },
+    {
+      "type": "new_committee",
+      "source": "fec",
+      "committee_id": "C00965152",
+      "name": "AFROAMERICAN GROSS DOMESTIC PRODUCT",
+      "committee_type": "O",
+      "first_file_date": "2026-11-12",
+      "state": "GA",
+      "city": null
+    },
+    {
+      "type": "new_committee",
+      "source": "fec",
+      "committee_id": "C00965160",
+      "name": "VIET AMERICA",
+      "committee_type": "O",
+      "first_file_date": "2026-11-12",
+      "state": "WI",
+      "city": null
+    },
+    {
+      "type": "new_committee",
+      "source": "fec",
+      "committee_id": "C00965087",
+      "name": "AMERICANS FOR MEDICARE",
+      "committee_type": "O",
+      "first_file_date": "2026-11-11",
+      "state": "VA",
+      "city": null
+    },
+    {
+      "type": "new_committee",
+      "source": "fec",
+      "committee_id": "C00964981",
+      "name": "RIGHT FOR LOUISIANA PAC",
+      "committee_type": "O",
+      "first_file_date": "2026-11-10",
+      "state": "LA",
+      "city": null
+    },
+    {
+      "type": "new_committee",
+      "source": "fec",
+      "committee_id": "C00965012",
+      "name": "WE THE PEOPLE PAC",
+      "committee_type": "V",
+      "first_file_date": "2026-11-10",
       "state": "DC",
       "city": null
     },
     {
       "type": "new_committee",
       "source": "fec",
-      "committee_id": "C00964429",
-      "name": "MARCUS OWEN BELL",
-      "committee_type": "U",
-      "first_file_date": "2026-11-01",
-      "state": "NV",
+      "committee_id": "C00964627",
+      "name": "MIGHTY ALABAMA STRIKE FORCE",
+      "committee_type": "O",
+      "first_file_date": "2026-11-04",
+      "state": "AL",
+      "city": null
+    },
+    {
+      "type": "new_committee",
+      "source": "fec",
+      "committee_id": "C00964577",
+      "name": "MEDICAL JUSTICE PAC LLC",
+      "committee_type": "O",
+      "first_file_date": "2026-11-03",
+      "state": "FL",
+      "city": null
+    },
+    {
+      "type": "new_committee",
+      "source": "fec",
+      "committee_id": "C00964536",
+      "name": "CLEAN HOUSE",
+      "committee_type": "V",
+      "first_file_date": "2026-11-03",
+      "state": "MA",
+      "city": null
+    },
+    {
+      "type": "new_committee",
+      "source": "fec",
+      "committee_id": "C00964445",
+      "name": "FAITH IN OUR FUTURE",
+      "committee_type": "O",
+      "first_file_date": "2026-11-02",
+      "state": "DC",
+      "city": null
+    },
+    {
+      "type": "new_committee",
+      "source": "fec",
+      "committee_id": "C00964452",
+      "name": "WPFTU PAC",
+      "committee_type": "O",
+      "first_file_date": "2026-11-02",
+      "state": "TN",
+      "city": null
+    },
+    {
+      "type": "new_committee",
+      "source": "fec",
+      "committee_id": "C00964460",
+      "name": "KEYSTONE COMMON SENSE",
+      "committee_type": "O",
+      "first_file_date": "2026-11-02",
+      "state": "VA",
       "city": null
     }
   ]
